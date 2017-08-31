@@ -7,5 +7,8 @@ The project makes use of [```cclib```](https://github.com/cclib/cclib), [```3Dmo
 * [Using python virtual environment](https://github.com/nitish6174/openchemvault#using-python-virtual-environment)
 
 ## User guide
+* [[Setting it up|User-guide#setting-it-up]]
+* [[Using the web interface|User-guide#using-the-web-interface]]
+* [[API documentation|User-guide#api-documentation]]
 
 ## Developer's guide
