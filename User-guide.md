@@ -1,6 +1,4 @@
-## User guide
-
-### Setting it up
+## Setting it up
 
 Once you have setup the project on your machine, you might be ready to try it out by building your own data repository of *computational chemistry log files*.
 
@@ -16,7 +14,7 @@ Then, run the application using ```python run.py``` along with necessary paramet
 
 Finally, irrespective of whether database setup was run or not, the flask application will be available in browser at 5000 port (flexibility to change app port is yet to be implemented in the project).
 
-### Using the web interface
+## Using the web interface
 
 Here are the features available in web front-end as of now:
 * Any computational chemistry log file (of format supported by cclib) can be uploaded on the webpage to view the parsed data from it
@@ -28,7 +26,7 @@ Here are the features available in web front-end as of now:
 * Download data of a particular document
 * Page to upload and add a log file to the data repository
 
-### API documentation
+## API documentation
 
 Following APIs are available:
 * ```/api/browse/molecules``` (GET, POST)  
